@@ -3,7 +3,7 @@ Game project one for Forsbergs game programming education.
 
 Created by:
 
-Sebastian Ditz - Scrum Master & Programming
+... Ditz - Scrum Master & Programming
 
 Sixten Björling - Player Animation Logic & Programmer
 
